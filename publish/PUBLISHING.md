@@ -43,17 +43,17 @@ Future updates: raise `"version"` in `manifest.json` (e.g. `1.0.1`), zip the sam
 Job Tracker+
 ```
 
-**Summary** (from the manifest, 127 of 132 characters)
+**Summary** (from the manifest, 124 of 132 characters)
 ```
-Save any job from LinkedIn, Indeed, Reed or any site in one click. Track stages and follow-ups. Private: stays in your browser.
+Save any job from any job site or careers page in one click. Track stages, follow-ups and interviews. Stays in your browser.
 ```
 
 **Description**
 ```
-Applying for jobs on five different sites? Job Tracker+ keeps every application in one private list, so you always know where you applied, where each one stands, and what to do next.
+Applying for jobs on several different sites? Job Tracker+ keeps every application in one private list, so you always know where you applied, where each one stands, and what to do next.
 
 ADD A JOB FROM ANY SITE, IN ONE CLICK
-On any job posting, whether it's Indeed, Reed, Totaljobs, Monster, Glassdoor, CharityJob or a company's own careers page, click the Job Tracker+ button (or press Alt+Shift+J). A panel opens on the page with the title, company, location, salary, work mode and the full job description filled in. It works on search pages and job pop-ups too, where it reads the job you have open. If anything is missing, click 🎯 and point at it on the page. Check the details and save.
+On any job posting, on a job board or a company's own careers page, click the Job Tracker+ button (or press Alt+Shift+J). A panel opens on the page with the title, company, location, salary, work mode and the full job description filled in. It works on search pages and job pop-ups too, where it reads the job you have open. If anything is missing, click 🎯 and point at it on the page. Check the details and save.
 
 BRING IN YOUR LINKEDIN JOBS
 Open LinkedIn's Job tracker (My Jobs) and click "Read all pages". Your saved, applied, interview and archived jobs are added to the tracker with LinkedIn's status (Applied, Application viewed, Not moving forward…). Pages you browse normally are picked up too, and changes you make on LinkedIn update the tracker.
@@ -74,10 +74,10 @@ Insights show applications per week, your response and interview rates, the path
 PRIVATE BY DESIGN
 • No account, no sign-up.
 • Everything is stored in your own browser. No servers, no analytics, no tracking. The extension makes no network requests at all.
-• It reads a job page only when you click its button. It never reads email, chat or document sites (Gmail, Outlook, Slack, Google Docs…) on its own; there you get a "Scan this page" button instead. On LinkedIn, it reads only your own My Jobs pages.
+• It reads a job page only when you click its button. It never reads email, chat or document sites on its own; there you get a "Scan this page" button instead. On LinkedIn, it reads only your own My Jobs pages.
 • Back up to a file, restore, or export to CSV (Excel, Google Sheets) whenever you like.
 
-Job Tracker+ is an independent tool and is not affiliated with or endorsed by LinkedIn, Indeed, Reed, Totaljobs, Monster or any other job site.
+Job Tracker+ is an independent tool and is not affiliated with or endorsed by LinkedIn or any other job site.
 ```
 
 **Category**: `Workflow & Planning` (under Productivity). Alternative: `Tools`.

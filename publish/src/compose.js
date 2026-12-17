@@ -38,7 +38,7 @@ const frames = {
       .win .shot{width:100%}`,
     `<div class="top"><div><div class="brand" style="margin-bottom:22px"><img src="${icon}">Job Tracker+</div>
       <h1>Every job you apply for.<br><em>One tracker.</em></h1></div>
-      <p class="sub">LinkedIn, Indeed, Reed, company career pages. One board: drag jobs from Saved to Offer.</p></div>
+      <p class="sub">Job boards, company careers pages, LinkedIn. One board: drag jobs from Saved to Offer.</p></div>
       ${browser('Job Tracker+', 'dashboard.png')}`],
 
   'screenshot-2-add-from-any-site': [1280, 800, `
@@ -113,7 +113,7 @@ const frames = {
       .win{position:absolute;left:660px;top:70px;width:900px}`,
     `<div class="left"><div class="brand"><img src="${icon}">Job Tracker+</div>
       <h1>Every job you apply for. <em>One tracker.</em></h1>
-      <p class="sub">LinkedIn, Indeed, Reed, company sites and more. Save any job in one click. Private: stays in your browser.</p></div>
+      <p class="sub">Any job site or careers page. Save any job in one click. Private: stays in your browser.</p></div>
       ${browser('Job Tracker+', 'dashboard.png')}`],
 
   'social-1200x630': [1200, 630, `

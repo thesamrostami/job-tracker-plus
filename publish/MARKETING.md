@@ -4,7 +4,7 @@ Replace `[store link]` with the Chrome Web Store URL once the extension is live.
 
 ## Positioning
 
-**Who it's for:** people applying for lots of jobs across several sites (LinkedIn, Indeed, Reed, Totaljobs, company career pages) who have lost track, or are keeping a messy spreadsheet.
+**Who it's for:** people applying for lots of jobs across several sites (job boards, LinkedIn, company career pages) who have lost track, or are keeping a messy spreadsheet.
 
 **The problem:** every site keeps its own list, none of them sort or filter properly, and a month later you can't remember where you applied, when, or who to chase.
 
@@ -30,7 +30,7 @@ Replace `[store link]` with the Chrome Web Store URL once the extension is live.
 > Free Chrome extension that tracks every job you apply for, on any site, with one click.
 
 **Two lines**
-> Job Tracker+ keeps every job application in one private list: LinkedIn, Indeed, Reed, company sites and more. One click saves a job, and it reminds you who to follow up with.
+> Job Tracker+ keeps every job application in one private list: job boards, LinkedIn, company sites and more. One click saves a job, and it reminds you who to follow up with.
 
 **Paragraph**
 > Applying for jobs on five different sites? Job Tracker+ is a free Chrome extension that puts every application in one list. On any job posting, click the button and the title, company, salary and job description are filled in. Set a follow-up date, add notes, and see which sites actually get you replies. No account, no servers: everything stays in your browser.
@@ -41,7 +41,7 @@ Replace `[store link]` with the Chrome Web Store URL once the extension is live.
 ```
 I got tired of losing track of job applications.
 
-LinkedIn has its list, Indeed has another, Reed another, and company career pages have none at all. A month in, I couldn't tell you where I'd applied, when, or who I was meant to follow up with.
+LinkedIn has its list, each job board has another, and company career pages have none at all. A month in, I couldn't tell you where I'd applied, when, or who I was meant to follow up with.
 
 So I built Job Tracker+, a free Chrome extension:
 
@@ -60,7 +60,7 @@ Feedback very welcome. What would make it more useful for you?
 
 ### X / Twitter / Bluesky / Threads
 ```
-Job hunting across LinkedIn, Indeed, Reed and a dozen career pages?
+Job hunting across LinkedIn, job boards and a dozen career pages?
 
 I made a free Chrome extension that keeps every application in one list. One click saves a job, and it reminds you who to chase.
 
@@ -74,7 +74,7 @@ Check each subreddit's self-promotion rules first. Many allow it only in weekly 
 
 Title: `I built a free Chrome extension to track job applications across every site (one click, any site)`
 ```
-I was applying on LinkedIn, Indeed, Reed and a bunch of company career pages, and lost track of what I'd sent where. Spreadsheets didn't last because copying every job in was a chore.
+I was applying on LinkedIn, job boards and a bunch of company career pages, and lost track of what I'd sent where. Spreadsheets didn't last because copying every job in was a chore.
 
 So I made Job Tracker+:
 - On any job posting, click the button and it fills in title, company, location, salary and saves the job description
@@ -115,7 +115,7 @@ To change the text or layout, edit `src/compose.js` and re-run it (see `src/READ
 
 ## Search keywords
 Words people search for in the Chrome Web Store, already used naturally in the description:
-job tracker, job application tracker, job search, application tracker, job hunt, LinkedIn jobs, Indeed, Reed, interview tracker, job search organiser, careers.
+job tracker, job application tracker, job search, application tracker, job hunt, LinkedIn jobs, interview tracker, job search organiser, careers.
 
 ## Launch checklist
 - [ ] Extension approved and public
