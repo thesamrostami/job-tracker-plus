@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Job Tracker+</title>
+  <link rel="icon" href="icons/icon32.png">
+  <link rel="stylesheet" href="tracker.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><img src="icons/icon48.png" alt="" width="28" height="28"><span>Job Tracker+</span></div>
+    <label class="search">
+      <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><circle cx="9" cy="9" r="6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m14 14 4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <input id="q" type="search" placeholder="Search jobs, companies, notes, descriptions…" autocomplete="off" aria-label="Search">
+      <kbd>/</kbd>
+    </label>
+    <div class="top-actions">
+      <button id="add" class="btn primary"><span aria-hidden="true">＋</span> Add job</button>
+      <div class="menu-wrap">
+        <button id="more" class="btn icon" aria-label="More actions" aria-haspopup="menu" title="Export, backup, restore">⋯</button>
+        <div id="moreMenu" class="menu" role="menu" hidden>
+          <button role="menuitem" data-act="csv">Export shown jobs (CSV)</button>
+          <button role="menuitem" data-act="backup">Back up everything</button>
+          <button role="menuitem" data-act="restore">Restore from a backup…</button>
+          <hr>
+          <button role="menuitem" data-act="help">How to add jobs</button>
+          <hr>
+          <button role="menuitem" data-act="clear" class="danger">Delete all data…</button>
+        </div>
+      </div>
+    </div>
+  </header>
+  <input id="restoreFile" type="file" accept="application/json,.json" hidden>
+
+  <nav class="bar">
+    <div class="tabs" role="tablist">
+      <button role="tab" data-view="board">Board</button>
+      <button role="tab" data-view="list">List</button>
+      <button role="tab" data-view="insights">Insights</button>
+    </div>
+    <div class="filters" id="filters">
+      <select id="fSource" aria-label="Where you found it"></select>
+      <select id="fRange" aria-label="When"></select>
+      <button id="fDue" class="chip" aria-pressed="false">Follow-ups due</button>
+      <button id="fClear" class="link" hidden>Clear filters</button>
+    </div>
+    <span class="local" id="local">Saved in this browser only</span>
+  </nav>
+
+  <div id="due" class="due" hidden></div>
+  <main id="view"></main>
+
+  <div id="scrim" class="scrim" hidden></div>
+  <aside id="drawer" class="drawer" aria-hidden="true" aria-label="Job details"></aside>
+  <div id="pop" class="menu pop" role="menu" hidden></div>
+  <div id="toast" class="toast" role="status" hidden></div>
+  <div id="tip" class="tip" hidden></div>
+
+  <dialog id="dlg" class="dlg">
+    <form method="dialog">
+      <h2 id="dlgTitle"></h2>
+      <div id="dlgBody"></div>
+      <div class="dlg-btns" id="dlgBtns"></div>
+    </form>
+  </dialog>
+
+  <script src="shared.js"></script>
+  <script src="dashboard.js"></script>
+</body>
+</html>
